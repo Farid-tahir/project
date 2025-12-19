@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding: 0;
+
+}
+body{
+    height: 270vh;
+    background-color: hsl(0, 0%, 100%);
+    background-color: #474747;
+    font-size: larger;
+    display: flex;
+    flex-direction: column;
+    background:radial-gradient(whitesmoke, #474747) no-repeat ;
+}
+header,nav,main,footer{
+    display: grid;
+    grid-template-columns: 100%;
+text-align: center;
+
+
+}
+header,footer{
+    position:sticky;
+    color: whitesmoke;
+    background-color: rgba(25, 23, 23, 0.664);
+}
+header{
+    top: 0;
+}
+nav{
+    background-color: white;
+    color:black;
+    justify-items: right;
+
+}
+footer{
+    bottom:0;
+}
+main{
+    flex-grow:1;
+    place-content: center;
+}
+nav ul li{
+    list-style-type: none;
+    display:flex;
+
+    
+}
+a{
+    text-decoration: none;
+        padding: 10px;
+}
+::selection{
+    background-color: red;
+    color: gold;
+}
+input{
+        display: none;
+}
+::placeholder{
+    color: red;
+    background-color: green;
+
+}
+:visited{
+color: black;
+}
+nav ul li a:visited:active{
+    color: red;
+
+} nav ul li a:hover{
+        background-color: gray;
+}
+@media (prefers-color-scheme: light) {
+    input{
+            display: block;
+    }
+    body{
+        background-color: red;
+        color: gold;
+    }
+    a{
+        color: gold;
+    }
+    header{
+        background-color: blue;
+    }
+
+}
+@media screen and (max-width:300px) {
+    header{
+        background-color: red;
+    }
+    nav ul li{
+        display: none;
+    }
+}
